@@ -18,7 +18,7 @@ El sedentarismo es mal hábito que muchas personas han decidido acoger en sus vi
 ## 5. Redactar la descripción de visión del producto.
 
 Es un proyecto, para la comunidad educativa Santa Elena que tiene la necesidad de hacer ejercicio.
-Se llama Educatrainning y es una aplicación móvil, que induce a la gente a hacer ejercicio, y te da planes distintos de ejercicio depende de lo que quieras lograr,a diferencia de otras aplicaciones como "ejercicios en casa" la cual solo da ejercicios para aumentar la masa muscular, nuestro producto busca satisfacer todas las necesidades de quien quiere volverse deportista o tener una vida sana.
+Se llama Educatrainning y es una aplicación móvil, que induce a la gente a hacer ejercicio, y te da planes distintos de ejercicio depende de lo que quieras lograr, a diferencia de otras aplicaciones como "ejercicios en casa" la cual solo da ejercicios para aumentar la masa muscular, nuestro producto busca satisfacer todas las necesidades de quien quiere volverse deportista o tener una vida sana.
 
 ## 6. Implementar el tablero de visión del producto.
 
