@@ -3,10 +3,11 @@
 
 ![](http://imgfz.com/i/oTyBedZ.png)
 
-## 2. Redactar la declaración de la situación.
+## 2. Declarar la situación del problema.
+
 hola xD
 
-## 3. En la matriz de identificación de interesados ubique a cada uno de sus interesado
+## 3. Identificar y describir interesados.
 * Personas que usaran el sistema
 1. Alumnos
 2. Docentes
