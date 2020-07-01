@@ -22,5 +22,5 @@ Se llama Educatrainning y es una aplicación móvil, que induce a la gente a hac
 
 ## 6. Implementar el tablero de visión del producto.
 
-![](http://imgfz.com/i/XV7H8wl.png)
+![](http://imgfz.com/i/BaCGlm2.png)
 
