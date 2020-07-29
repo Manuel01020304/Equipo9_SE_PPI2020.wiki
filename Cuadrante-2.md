@@ -1,3 +1,6 @@
 # Prototipo de Baja Fidelidad
 
-![](https://imgur.com/undefined)
+![](http://imgfz.com/i/QNU3ead.jpeg)
+
+![](http://imgfz.com/i/KeDj901.jpeg)
+
