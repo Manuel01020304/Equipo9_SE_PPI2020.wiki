@@ -8,9 +8,13 @@
 
 # Prototipo de Baja Fidelidad
 
-![](http://imgfz.com/i/QNU3ead.jpeg)
+![](http://imgfz.com/i/fMyuwnU.png)
 
-![](http://imgfz.com/i/KeDj901.jpeg)
+![](http://imgfz.com/i/ZpVD76t.png)
+
+![](http://imgfz.com/i/RC6cKyL.png)
+
+![](http://imgfz.com/i/ZUQh2N1.png)
 
 # Cuadro de objetos
 
