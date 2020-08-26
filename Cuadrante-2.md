@@ -1,6 +1,6 @@
 # Historias de Usuario
 
-![](http://imgfz.com/i/J1W4g5B.png)
+
 
 # Mapa de Historias de Usuario
 
