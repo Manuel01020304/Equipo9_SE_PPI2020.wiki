@@ -24,3 +24,6 @@ Se llama Educatrainning y es una aplicación móvil, que induce a la gente a hac
 
 ![](http://imgfz.com/i/BaCGlm2.png)
 
+## 7. Validación con al menos 5 usuarios.
+
+![](https://ibb.co/6rvZ3yN)
