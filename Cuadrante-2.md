@@ -16,6 +16,10 @@
 
 ![](http://imgfz.com/i/ZUQh2N1.png)
 
+# Validaciones con 5 usuarios.
+
+![](http://imgfz.com/i/yjnSg1N.png)
+
 # Cuadro de objetos
 
 ![](http://imgfz.com/i/EmDdpJb.jpeg)
