@@ -1,3 +1,3 @@
-# Diseño del modelo Entidad-Relación
+# Modelo Relacional
 
 ![](http://imgfz.com/i/wifQZql.jpeg)
