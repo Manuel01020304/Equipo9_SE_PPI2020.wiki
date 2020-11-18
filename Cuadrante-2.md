@@ -22,7 +22,7 @@
 
 # Cuadro de objetos
 
-![](http://imgfz.com/i/EmDdpJb.jpeg)
+![](http://imgfz.com/i/HVz64Xd.png)
 
 # Flujo de tareas por funcionalidades
 
