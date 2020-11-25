@@ -1,6 +1,6 @@
 # Modelo Entidad-Relación
 
-![](http://imgfz.com/i/q6vLPeD.png)
+![](http://imgfz.com/i/0cYa3o9.png)
 
 # Definir los servicios de Backend
 
